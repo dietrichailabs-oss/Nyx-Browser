@@ -3,7 +3,7 @@
 <p align="center">
 <a href="https://github.com/dietrichailabs-oss/Nyx-Browser/releases/tag/v0.2.180.0"><img alt="Available 0.2.180.0" src="https://img.shields.io/badge/Available-0.2.180.0-168A99?style=for-the-badge"></a>
 <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078D4?style=for-the-badge">
-<img alt="Linux amd64" src="https://img.shields.io/badge/Linux-amd64-E95420?style=for-the-badge&logo=linux&logoColor=white">
+<a href="#getting-started"><img alt="Linux amd64: Nyx OS, Ubuntu and Lubuntu" src="https://img.shields.io/badge/Linux-Nyx%20OS%20%C2%B7%20Ubuntu%20%C2%B7%20Lubuntu-E95420?style=for-the-badge&logo=linux&logoColor=white"></a>
 <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/License-MIT-805AD5?style=for-the-badge"></a>
 </p>
 
