@@ -4,9 +4,9 @@ Captures from Nyx OS. Each caption identifies the build shown.
 
 ## Tor inside Nyx
 
-Tor inside Nyx — The Tor Project confirmed this request in the Extreme Security tab. The capture excludes the IP line. This check covers one request. Nyx is not Tor Browser. · Nyx OS capture · Fix 12
+Tor inside Nyx — The Tor Project confirmed this request in the Extreme Security tab. The IP line is cropped out and the pointer is hidden. This check covers one request. Nyx is not Tor Browser. · Nyx OS capture · Fix 12
 
-![Tor inside Nyx](assets/guest-tor-project-success.jpg)
+![Tor inside Nyx](assets/guest-tor-project-success.svg)
 
 ## Standard
 

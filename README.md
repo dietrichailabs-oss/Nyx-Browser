@@ -15,6 +15,47 @@ Nyx Browser by Dietrich AI Labs keeps everyday browsing and temporary sessions i
 
 [Explore the features](docs/features.md) · [Browse 39 screenshots](docs/screenshots.md) · [Visit Dietrich AI Labs](https://www.dietrichailabs.com/nyx-browser.html)
 
+## Before you install
+
+### Choose how you browse
+
+| Mode | When to use it |
+| --- | --- |
+| Standard | Keep bookmarks, history and eligible sign-ins between visits. Use the optional vault to fill forms. |
+| Private | Open a temporary session. Resetting it closes its tabs and discards local session data. |
+| Guest | Give someone else a separate temporary workspace. Reset it before taking the device back. |
+| Extreme Security | Enable Tor in the same window. Navigation stays blocked until Tor connects. |
+
+![Standard mode with navigation, privacy status and quick actions](docs/assets/standard.png)
+
+The start page puts privacy status, site permissions and session controls together. Switch modes, choose a color theme or match the appearance to your current mode. Use the library to return to bookmarks and history, or clear browsing data in Settings. Track file transfers in the toolbar and open Downloads to find completed files.
+
+### Save logins and addresses on your terms
+
+In Standard, enable password saving and address filling separately. Submit a form on a supported site and choose whether to save the entry. On your next visit, use the saved details in matching fields. Open Password Manager to search, edit or remove a login. On Linux, link the vault to desktop sign-in for automatic unlocking.
+
+![Nyx Password Manager with search and account controls](docs/assets/manager.png)
+
+### Translate a public page
+
+Use the system language or pick another target in Languages. Open the translation in a new tab to keep the original nearby. Google Translate receives the page address and fetches the public page. Avoid private links or URLs containing tokens.
+
+![Translation dialog showing language detection and target language](docs/assets/translate-page.png)
+
+### Use Tor in the current window
+
+Select **Extreme Security → Enable Tor**. Wait for the connection before opening a site. You can check the route at [check.torproject.org](https://check.torproject.org/).
+
+![Tor connection check inside Nyx](docs/assets/guest-tor-project-success.svg)
+
+The Tor Project confirmed this request in a Nyx OS Fix 12 capture. The IP line is cropped out and the pointer is hidden. This shows one connection. Nyx does not provide all Tor Browser fingerprinting protections. Temporary sessions also leave downloaded files on disk.
+
+[See all 39 screenshots and build labels](docs/screenshots.md)
+
+### Updates and platform support
+
+Open **Security updates** to check for a signed update. Save your work before restarting. Windows and Linux use different packages. The screenshots show Linux builds and individual controls can vary by version.
+
 ## Getting started
 
 Compare your download with [CHECKSUMS.txt](CHECKSUMS.txt) before installing.
@@ -22,15 +63,6 @@ Compare your download with [CHECKSUMS.txt](CHECKSUMS.txt) before installing.
 **Windows x64** — Extract the ZIP, read the included instructions and open Setup. The preview is self-signed. Windows may show a publisher warning. Keep Windows protections enabled.
 
 **Linux amd64 · Preview 6 Fix 15** — Tested on Nyx OS R36.5, based on Lubuntu 26.04.1. The package also targets Ubuntu and Lubuntu 26.04. Standalone installs on those distributions have not been independently verified. Open the .deb with your software installer. Sign out and back in to enable desktop sign-in for the vault, then open Nyx Browser Preview from the applications menu.
-
-## Inside Nyx
-
-- Choose whether to save passwords and addresses. Manage saved accounts in Password Manager.
-- Translate pages in a separate tab and keep the original open for comparison.
-- Track downloads from the toolbar, organize bookmarks and choose a theme.
-- Enable Tor directly in Extreme Security. Navigation stays blocked while Tor connects. Nyx does not provide all Tor Browser fingerprinting protections.
-
-[![Tor inside Nyx on Linux, Fix 12](docs/assets/guest-tor-project-success.jpg)](docs/screenshots.md)
 
 ## Source and licenses
 
