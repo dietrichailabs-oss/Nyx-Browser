@@ -11,7 +11,7 @@
 
 Nyx Browser by Dietrich AI Labs keeps everyday browsing and temporary sessions in one window. Use Standard for your regular sites, switch to Private or Guest for a separate session, or enable Tor in an Extreme Security tab.
 
-**[Download for Windows](https://downloads.dietrichailabs.com/NyxBrowser-0.2.180.0-Windows-x64.zip) · [Download for Linux](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/nyx-browser-preview_0.2.180~preview6+fix15_amd64.deb) · [All release files](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/tag/v0.2.180.0)**
+**[Download for Windows](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.180.0/NyxBrowser-0.2.180.0-Windows-x64.zip) · [Download for Linux](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.180.0/NyxBrowser-0.2.180.0-Linux-amd64.zip) · [Release page](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/tag/v0.2.180.0)**
 
 [Explore the features](docs/features.md) · [Browse 39 screenshots](docs/screenshots.md) · [Visit Dietrich AI Labs](https://www.dietrichailabs.com/nyx-browser.html)
 
@@ -58,14 +58,14 @@ Open **Security updates** to check for a signed update. Save your work before re
 
 ## Getting started
 
-Compare your download with [CHECKSUMS.txt](CHECKSUMS.txt) before installing.
+Compare your download with [the ZIP checksums](docs/downloads.md) before installing.
 
 **Windows x64** — Extract the ZIP, read the included instructions and open Setup. The preview is self-signed. Windows may show a publisher warning. Keep Windows protections enabled.
 
-**Linux amd64 · Preview 6 Fix 15** — Tested on Nyx OS R36.5, based on Lubuntu 26.04.1. The package also targets Ubuntu and Lubuntu 26.04. Standalone installs on those distributions have not been independently verified. Open the .deb with your software installer. Sign out and back in to enable desktop sign-in for the vault, then open Nyx Browser Preview from the applications menu.
+**Linux amd64 · Preview 6 Fix 15** — Tested on Nyx OS R36.5, based on Lubuntu 26.04.1. The package also targets Ubuntu and Lubuntu 26.04. Standalone installs on those distributions have not been independently verified. Extract the ZIP and open the .deb with your software installer. Sign out and back in to enable desktop sign-in for the vault, then open Nyx Browser Preview from the applications menu.
 
 ## Source and licenses
 
-This is the public release repository. Find the Windows setup source, Linux integration source, notices and checksums under [release assets](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/tag/v0.2.180.0). GitHub’s automatic source archives contain the repository documentation and screenshots. For Qt source, download all three numbered parts together and open the .001 file with a split archive utility.
+Find the [source kits, Qt archives, notices and checksums](docs/downloads.md) for both platforms.
 
 Nyx code and documentation are [MIT licensed](LICENSE). Third-party software retains its own terms. See the component notices for each platform.
