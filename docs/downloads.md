@@ -1,13 +1,13 @@
-# Nyx Browser 0.2.180.0 downloads and source
+# Nyx Browser 0.2.183.0 downloads and source
 
 ## Installer ZIP checksums
 
 Compare the SHA-256 of your download with the matching value below.
 
-[NyxBrowser-0.2.180.0-Windows-x64.zip](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.180.0/NyxBrowser-0.2.180.0-Windows-x64.zip)
+[NyxBrowser-0.2.183.0-Windows-x64.zip](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.183.0/NyxBrowser-0.2.183.0-Windows-x64.zip)
 
 ~~~text
-f5e84237fe4ef210c5bb625ccfc3a31205eb58ad6526a868641ca550e5cd6525
+1ca6552f66865a6872c4c9742252da7a0b61da70352d70fcda7bbf866a236851
 ~~~
 
 [NyxBrowser-0.2.180.0-Linux-amd64.zip](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.180.0/NyxBrowser-0.2.180.0-Linux-amd64.zip)
@@ -18,10 +18,10 @@ f5e84237fe4ef210c5bb625ccfc3a31205eb58ad6526a868641ca550e5cd6525
 
 ## Windows
 
-- [Windows setup source](https://downloads.dietrichailabs.com/NyxBrowser-0.2.180.0-Windows-Setup-Source.zip)
-- [Third-party notices](https://downloads.dietrichailabs.com/NyxBrowser-0.2.180.0-Windows-Notices.zip)
-- [End-user license agreement](https://downloads.dietrichailabs.com/NyxBrowser-0.2.180.0-EULA.txt)
-- [Windows checksums](https://downloads.dietrichailabs.com/NyxBrowser-0.2.180.0-Windows-SHA256SUMS.txt)
+- [Windows setup source](https://downloads.dietrichailabs.com/NyxBrowser-0.2.183.0-Windows-Setup-Source.zip)
+- [Third-party notices](https://downloads.dietrichailabs.com/NyxBrowser-0.2.183.0-Windows-Notices.zip)
+- [End-user license agreement](https://downloads.dietrichailabs.com/NyxBrowser-0.2.183.0-EULA.txt)
+- [Windows checksums](https://downloads.dietrichailabs.com/NyxBrowser-0.2.183.0-Windows-SHA256SUMS.txt)
 
 ## Linux · Preview 6 Fix 15
 

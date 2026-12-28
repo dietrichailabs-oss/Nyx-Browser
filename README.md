@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/assets/nyx-browser-banner.svg" alt="Nyx Browser" width="100%"></p>
 
 <p align="center">
-<a href="https://github.com/dietrichailabs-oss/Nyx-Browser/releases/tag/v0.2.180.0"><img alt="Available 0.2.180.0" src="https://img.shields.io/badge/Available-0.2.180.0-168A99?style=for-the-badge"></a>
+<a href="https://github.com/dietrichailabs-oss/Nyx-Browser/releases/tag/v0.2.183.0"><img alt="Available 0.2.183.0" src="https://img.shields.io/badge/Available-0.2.183.0-168A99?style=for-the-badge"></a>
 <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078D4?style=for-the-badge">
 <a href="#getting-started"><img alt="Linux amd64: Nyx OS, Ubuntu and Lubuntu" src="https://img.shields.io/badge/Linux-Nyx%20OS%20%C2%B7%20Ubuntu%20%C2%B7%20Lubuntu-E95420?style=for-the-badge&logo=linux&logoColor=white"></a>
 <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/License-MIT-805AD5?style=for-the-badge"></a>
@@ -11,7 +11,7 @@
 
 Nyx Browser by Dietrich AI Labs keeps everyday browsing and temporary sessions in one window. Use Standard for your regular sites, switch to Private or Guest for a separate session, or enable Tor in an Extreme Security tab.
 
-**[Download for Windows](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.180.0/NyxBrowser-0.2.180.0-Windows-x64.zip) · [Download for Linux](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.180.0/NyxBrowser-0.2.180.0-Linux-amd64.zip) · [Release page](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/tag/v0.2.180.0)**
+**[Download for Windows](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.183.0/NyxBrowser-0.2.183.0-Windows-x64.zip) · [Download for Linux](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.180.0/NyxBrowser-0.2.180.0-Linux-amd64.zip) · [Release page](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/tag/v0.2.183.0)**
 
 [Explore the features](docs/features.md) · [Browse 39 screenshots](docs/screenshots.md) · [Visit Dietrich AI Labs](https://www.dietrichailabs.com/nyx-browser.html)
 
@@ -56,11 +56,15 @@ The Tor Project confirmed this request in a Nyx OS Fix 12 capture. The IP line i
 
 Open **Security updates** to check for a signed update. Save your work before restarting. Windows and Linux use different packages. The screenshots show Linux builds and individual controls can vary by version.
 
+## Windows 0.2.183.0 R2
+
+Press **Ctrl+J** to search downloads. Click an executable’s name to choose **Run** or **Open folder**. Automatic update checks are enabled by default. Linux remains on **0.2.180 Fix 15**.
+
 ## Getting started
 
 Compare your download with [the ZIP checksums](docs/downloads.md) before installing.
 
-**Windows x64** — Extract the ZIP, read the included instructions and open Setup. The preview is self-signed. Windows may show a publisher warning. Keep Windows protections enabled.
+**Windows x64** — Extract the ZIP, read the included instructions and open Setup. The Windows build is self-signed. Windows may show a publisher warning. Keep Windows protections enabled.
 
 **Linux amd64 · Preview 6 Fix 15** — Tested on Nyx OS R36.5, based on Lubuntu 26.04.1. The package also targets Ubuntu and Lubuntu 26.04. Standalone installs on those distributions have not been independently verified. Extract the ZIP and open the .deb with your software installer. Sign out and back in to enable desktop sign-in for the vault, then open Nyx Browser Preview from the applications menu.
 
