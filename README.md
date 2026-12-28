@@ -11,7 +11,7 @@
 
 Nyx Browser by Dietrich AI Labs keeps everyday browsing and temporary sessions in one window. Use Standard for your regular sites, switch to Private or Guest for a separate session, or enable Tor in an Extreme Security tab.
 
-**[Download for Windows](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.183.0/NyxBrowser-0.2.183.0-Windows-x64.zip) · [Download for Linux](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.180.0/NyxBrowser-0.2.180.0-Linux-amd64.zip) · [Release page](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/tag/v0.2.183.0)**
+**[Download for Windows](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.183.0/NyxBrowser-0.2.183.0-Windows-x64.zip) · [Download for Linux](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.183.0/NyxBrowser-0.2.183.0-Linux-amd64.zip) · [Release page](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/tag/v0.2.183.0)**
 
 [Explore the features](docs/features.md) · [Browse 39 screenshots](docs/screenshots.md) · [Visit Dietrich AI Labs](https://www.dietrichailabs.com/nyx-browser.html)
 
@@ -56,9 +56,9 @@ The Tor Project confirmed this request in a Nyx OS Fix 12 capture. The IP line i
 
 Open **Security updates** to check for a signed update. Save your work before restarting. Windows and Linux use different packages. The screenshots show Linux builds and individual controls can vary by version.
 
-## Windows 0.2.183.0 R2
+## Windows and Linux 0.2.183.0 R2
 
-Press **Ctrl+J** to search downloads. Click an executable’s name to choose **Run** or **Open folder**. Automatic update checks are enabled by default. Linux remains on **0.2.180 Fix 15**.
+Press **Ctrl+J** to search downloads. On Windows, select an executable to choose **Run** or **Open folder**. On Linux, native programs require confirmation and Windows executables stay folder-only. Automatic update checks are enabled by default. Existing Linux Fix 15 users can upgrade from **Security updates**.
 
 ## Getting started
 
@@ -66,7 +66,7 @@ Compare your download with [the ZIP checksums](docs/downloads.md) before install
 
 **Windows x64** — Extract the ZIP, read the included instructions and open Setup. The Windows build is self-signed. Windows may show a publisher warning. Keep Windows protections enabled.
 
-**Linux amd64 · Preview 6 Fix 15** — Tested on Nyx OS R36.5, based on Lubuntu 26.04.1. The package also targets Ubuntu and Lubuntu 26.04. Standalone installs on those distributions have not been independently verified. Extract the ZIP and open the .deb with your software installer. Sign out and back in to enable desktop sign-in for the vault, then open Nyx Browser Preview from the applications menu.
+**Linux amd64 · 0.2.183.0 R2** — Tested on Nyx OS R36.5, based on Lubuntu 26.04.1. The package also targets Ubuntu and Lubuntu 26.04. Standalone installs on those distributions have not been independently verified. Extract the ZIP and open the .deb with your software installer. Sign out and back in to enable desktop sign-in for the vault, then open Nyx Browser Preview from the applications menu.
 
 ## Source and licenses
 

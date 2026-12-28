@@ -10,10 +10,10 @@ Compare the SHA-256 of your download with the matching value below.
 1ca6552f66865a6872c4c9742252da7a0b61da70352d70fcda7bbf866a236851
 ~~~
 
-[NyxBrowser-0.2.180.0-Linux-amd64.zip](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.180.0/NyxBrowser-0.2.180.0-Linux-amd64.zip)
+[NyxBrowser-0.2.183.0-Linux-amd64.zip](https://github.com/dietrichailabs-oss/Nyx-Browser/releases/download/v0.2.183.0/NyxBrowser-0.2.183.0-Linux-amd64.zip)
 
 ~~~text
-9048989e51ba8663f50771a0f945327d23ce13690d90dace1f2d3449ab61fa58
+1e7d131d4b3c13f53a62a801fe59885a99052cf6682e29e7274faabcb5bbc674
 ~~~
 
 ## Windows
@@ -23,13 +23,16 @@ Compare the SHA-256 of your download with the matching value below.
 - [End-user license agreement](https://downloads.dietrichailabs.com/NyxBrowser-0.2.183.0-EULA.txt)
 - [Windows checksums](https://downloads.dietrichailabs.com/NyxBrowser-0.2.183.0-Windows-SHA256SUMS.txt)
 
-## Linux · Preview 6 Fix 15
+## Linux · 0.2.183.0 R2
 
-- [Direct .deb package](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/nyx-browser-preview_0.2.180~preview6+fix15_amd64.deb)
-- [Linux integration source](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/NyxBrowser-180-preview6-fix15-integration-source.zip)
+- [Direct .deb package](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/nyx-browser-preview_0.2.183~preview6+fix2_amd64.deb)
+- [Linux integration source](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/0.2.183~preview6+fix2/NyxBrowser-0.2.183.0-R2-Linux-integration-source.zip)
 - [Component notices](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/Linux-component-notices.zip)
-- [Signed inventory](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/SHA256SUMS)
-- [Detached inventory signature](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/SHA256SUMS.p7s)
+- [Signed inventory](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/0.2.183~preview6+fix2/SHA256SUMS)
+- [Detached inventory signature](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/0.2.183~preview6+fix2/SHA256SUMS.p7s)
+
+- [Publisher certificate](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/0.2.183~preview6+fix2/publisher.der)
+- [Linux installation guide](https://downloads.dietrichailabs.com/nyx-browser/linux/amd64/0.2.183~preview6+fix2/README.md)
 
 ### Qt source
 
